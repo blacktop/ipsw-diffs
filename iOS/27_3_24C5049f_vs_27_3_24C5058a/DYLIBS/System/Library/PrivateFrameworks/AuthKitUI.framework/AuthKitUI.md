@@ -1,0 +1,74 @@
+## AuthKitUI
+
+> `/System/Library/PrivateFrameworks/AuthKitUI.framework/AuthKitUI`
+
+```diff
+
+-560.250.6.1.0
+-  __TEXT.__text: 0xf8d04
++560.250.6.2.0
++  __TEXT.__text: 0xf8dac
+   __TEXT.__objc_methlist: 0x8dd4
+   __TEXT.__const: 0x28b4
+   __TEXT.__gcc_except_tab: 0x1254
+
+   __TEXT.__oslogstring: 0x62d9
+   __TEXT.__ustring: 0x2c
+   __TEXT.__constg_swiftt: 0x9c8
+-  __TEXT.__swift5_typeref: 0x1678
++  __TEXT.__swift5_typeref: 0x16cc
+   __TEXT.__swift5_reflstr: 0x53a
+   __TEXT.__swift5_fieldmd: 0x6c4
+   __TEXT.__swift5_builtin: 0xb4
+
+   __DATA_CONST.__objc_protorefs: 0x78
+   __DATA_CONST.__objc_superrefs: 0x2d0
+   __DATA_CONST.__objc_arraydata: 0x2b8
+-  __DATA_CONST.__got: 0x1080
++  __DATA_CONST.__got: 0x1088
+   __AUTH_CONST.__const: 0x1620
+   __AUTH_CONST.__cfstring: 0x53c0
+   __AUTH_CONST.__objc_const: 0x1a840
+
+   __AUTH_CONST.__objc_doubleobj: 0x40
+   __AUTH_CONST.__objc_dictobj: 0x78
+   __AUTH_CONST.__objc_arrayobj: 0x90
+-  __AUTH_CONST.__auth_got: 0x1058
++  __AUTH_CONST.__auth_got: 0x1070
+   __AUTH.__objc_data: 0x2750
+   __AUTH.__data: 0x680
+   __DATA.__objc_ivar: 0x7b4
+-  __DATA.__data: 0x2788
++  __DATA.__data: 0x2798
+   __DATA.__common: 0x70
+   __DATA_DIRTY.__objc_data: 0x438
+   __DATA_DIRTY.__data: 0x28
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  Functions: 4143
+-  Symbols:   6222
++  Functions: 4144
++  Symbols:   6223
+   CStrings:  1381
+ 
+Symbols:
++ _get_witness_table qd__7SwiftUI4ViewHD2_AaBPAAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQOyAA15ModifiedContentVyAKyAKy07AuthKitB0013CaptureHiddenC0VyAKyAKyAA4TextVAA14_OpacityEffectVGAA31AccessibilityAttachmentModifierVGGAA16_FlexFrameLayoutVGAA08_PaddingW0VGAA011_BackgroundT0VyAA06_ShapeC0VyAA16RoundedRectangleVAA5ColorVGGG_Qo_HO
++ _symbolic _____yAAyAAyAAy_____yAAyAAy__________G_____GG_____G_____G_____y_____y__________GGG_____G 7SwiftUI15ModifiedContentV 07AuthKitB017CaptureHiddenViewV AA4TextV AA14_OpacityEffectV AA31AccessibilityAttachmentModifierV AA16_FlexFrameLayoutV AA08_PaddingR0V AA011_BackgroundO0V AA06_ShapeI0V AA16RoundedRectangleV AA5ColorV AA14_TaskModifier2V
++ _symbolic _____yAAyAAy_____yAAyAAy__________G_____GG_____G_____G_____y_____y__________GGG 7SwiftUI15ModifiedContentV 07AuthKitB017CaptureHiddenViewV AA4TextV AA14_OpacityEffectV AA31AccessibilityAttachmentModifierV AA16_FlexFrameLayoutV AA08_PaddingR0V AA011_BackgroundO0V AA06_ShapeI0V AA16RoundedRectangleV AA5ColorV
++ _symbolic _____yAAy__________G_____G 7SwiftUI15ModifiedContentV AA4TextV AA14_OpacityEffectV AA31AccessibilityAttachmentModifierV
++ _symbolic _____yAAy_____yAAyAAy__________G_____GG_____G_____G 7SwiftUI15ModifiedContentV 07AuthKitB017CaptureHiddenViewV AA4TextV AA14_OpacityEffectV AA31AccessibilityAttachmentModifierV AA16_FlexFrameLayoutV AA08_PaddingR0V
++ _symbolic _____y__________G 7SwiftUI15ModifiedContentV AA4TextV AA14_OpacityEffectV
++ _symbolic _____y_____yAAyAAy__________G_____GG_____G 7SwiftUI15ModifiedContentV 07AuthKitB017CaptureHiddenViewV AA4TextV AA14_OpacityEffectV AA31AccessibilityAttachmentModifierV AA16_FlexFrameLayoutV
++ _symbolic _____y_____yAAyAAy_____yAAyAAy__________G_____GG_____G_____G_____y_____y__________GGG_Qo_ 7SwiftUI4ViewPAAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQO AA15ModifiedContentV 07AuthKitB0013CaptureHiddenC0V AA4TextV AA14_OpacityEffectV AA31AccessibilityAttachmentModifierV AA16_FlexFrameLayoutV AA08_PaddingW0V AA011_BackgroundT0V AA06_ShapeC0V AA16RoundedRectangleV AA5ColorV
++ _symbolic _____y_____yABy__________G_____GG 9AuthKitUI17CaptureHiddenViewV 05SwiftC015ModifiedContentV AD4TextV AD14_OpacityEffectV AD31AccessibilityAttachmentModifierV
+- _get_witness_table qd__7SwiftUI4ViewHD2_AaBPAAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQOyAA15ModifiedContentVyAKyAKyAKy07AuthKitB0013CaptureHiddenC0VyAA4TextVGAA16_FlexFrameLayoutVGAA14_OpacityEffectVGAA08_PaddingR0VGAA19_BackgroundModifierVyAA06_ShapeC0VyAA16RoundedRectangleVAA5ColorVGGG_Qo_HO
+- _symbolic _____yAAyAAyAAyAAy_____y_____G_____G_____G_____G_____y_____y__________GGG_____G 7SwiftUI15ModifiedContentV 07AuthKitB017CaptureHiddenViewV AA4TextV AA16_FlexFrameLayoutV AA14_OpacityEffectV AA08_PaddingM0V AA19_BackgroundModifierV AA06_ShapeI0V AA16RoundedRectangleV AA5ColorV AA14_TaskModifier2V
+- _symbolic _____yAAyAAyAAy_____y_____G_____G_____G_____G_____y_____y__________GGG 7SwiftUI15ModifiedContentV 07AuthKitB017CaptureHiddenViewV AA4TextV AA16_FlexFrameLayoutV AA14_OpacityEffectV AA08_PaddingM0V AA19_BackgroundModifierV AA06_ShapeI0V AA16RoundedRectangleV AA5ColorV
+- _symbolic _____yAAyAAy_____y_____G_____G_____G_____G 7SwiftUI15ModifiedContentV 07AuthKitB017CaptureHiddenViewV AA4TextV AA16_FlexFrameLayoutV AA14_OpacityEffectV AA08_PaddingM0V
+- _symbolic _____yAAy_____y_____G_____G_____G 7SwiftUI15ModifiedContentV 07AuthKitB017CaptureHiddenViewV AA4TextV AA16_FlexFrameLayoutV AA14_OpacityEffectV
+- _symbolic _____y_____G 9AuthKitUI17CaptureHiddenViewV 05SwiftC04TextV
+- _symbolic _____y_____yAAyAAyAAy_____y_____G_____G_____G_____G_____y_____y__________GGG_Qo_ 7SwiftUI4ViewPAAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQO AA15ModifiedContentV 07AuthKitB0013CaptureHiddenC0V AA4TextV AA16_FlexFrameLayoutV AA14_OpacityEffectV AA08_PaddingR0V AA19_BackgroundModifierV AA06_ShapeC0V AA16RoundedRectangleV AA5ColorV
+- _symbolic _____y_____y_____G_____G 7SwiftUI15ModifiedContentV 07AuthKitB017CaptureHiddenViewV AA4TextV AA16_FlexFrameLayoutV
+```

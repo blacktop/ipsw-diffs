@@ -63,6 +63,7 @@
 <details open>
   <summary>View diffs</summary>
 
+- [27.3 beta 2 _(v2)_ (24C5049f) .vs 27.3 beta 3 (24C5058a)](iOS/27_3_24C5049f_vs_27_3_24C5058a/README.md)
 - [27.2 (24B115) .vs 27.3 beta 1 (24C5037i)](iOS/27_2_24B115_vs_27_3_24C5037i/README.md)
 
 </details>
